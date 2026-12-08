@@ -1,0 +1,8 @@
+.env
+gradmatch.sqlite
+private_media/
+node_modules/
+dist/
+.vscode/
+*.log
+.DS_Store
